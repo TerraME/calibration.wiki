@@ -5,7 +5,8 @@
 
 #Classes#
  A class definition was implemented for each of the package functionalities:
-***Multiple-Runs, SaMDE (Self-Adaptive Mutation in the Differential Evolution), and Goodness-Of-Fit.
+***
+Multiple-Runs, SaMDE (Self-Adaptive Mutation in the Differential Evolution), and Goodness-Of-Fit.
 
 
 
