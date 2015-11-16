@@ -7,7 +7,10 @@
  A class definition was implemented for each of the package functionalities:
 ***
 Multiple-Runs, SaMDE (Self-Adaptive Mutation in the Differential Evolution), and Goodness-Of-Fit.
+***
 
+ The Multiple-Runs type has a variety of strategies to simulate a model, allowing the modeler to compare results of different tests to analyze the behavior of a model under different scenarios.
 
+ The SAMDE type execute the automatic calibration of a model using genetic algorithms, returning the best parametrization according to criteria defined by the user.
 
- The Multiple-Runs type has a variety of strategies to simulate a model, allowing the modeler to compare results of different tests to analyze the behavior of a model under different scenarios. The SAMDE type execute the automatic calibration of a model using genetic algorithms, returning the best parametrization according to criteria defined by the user. Lastly the Goodness-Of-Fit metrics evaluate the accuracy of a model when compared to a given reference. The code of the package is open-source and is available in the project page at GitHub. As future development, we will use the Calibration package to calibrate Amazonian deforestation models available in the literature.
+ Lastly the Goodness-Of-Fit metrics evaluate the accuracy of a model when compared to a given reference. The code of the package is open-source and is available in the project page at GitHub.
