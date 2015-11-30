@@ -61,4 +61,8 @@ local cs2 = CellularSpace{
 				database = file("Costanza2.map", "calibration"),
 				attrname = "Costanza"
 		}
-multiLevel{cs1 = cs, cs2 = cs2, attribute = "Costanza", continuous = false, graphics = true}
+multiLevel{cs1 = cs, cs2 = cs2, attribute = "Costanza", continuous = false, graphics = true
+
+***
+
+Costanza paper: http://1drv.ms/1LI8Fvb
