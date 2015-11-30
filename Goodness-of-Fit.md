@@ -13,17 +13,14 @@ _Comparing two cellular spaces considering a 2x2 pixel._
 
 At the end of the process all the different percentages are considered for the final fitness value, giving higher priority to those originating from smaller pixels comparison. The goal of the process is to consider the proportions between the data during the evaluation of a model. For example, in a deforestation model, besides the positions of the deforested regions, the deforested area ratios by district would be considered in assessing the accuracy of a model.
 
-`At the end of this process, all the different percentages calculated are considered for the final fitness value. A higher priority is given for those differences calculated from smaller windows. 
+`At the end of this process, all the different percentages calculated are considered for the final fitness value. A higher priority is given for those differences calculated from smaller windows.`
 
-The goal of this process is to consider the proportions between the data during the evaluation of a model. For example, in a deforestation model we want to consider both the precise positions of deforested regions and the deforested area ratios of different districts when assessing the accuracy of a model.`
+`The goal of this process is to consider the proportions between the data during the evaluation of a model. For example, in a deforestation model we want to consider both the precise positions of deforested regions and the deforested area ratios of different districts when assessing the accuracy of a model.`
 
 
 #PixelByPixel Metric.#
 
- Compares two CelluarSpace pixel by pixel and returns
-a number with the average precision between the values in each cell of both CelluarSpace.
-This precision is either 1 or 0, it's 1 if both values are equal and 0 if they aren't.
-If both maps are equal, the final result will be 1.
+Compares two CellularSpace pixel by pixel and returns a number with the average precision between the values in each cell of both CellularSpace. This precision is either 1 or 0, it's 1 if both values are equal and 0 if they aren't. If both maps are equal, the final result will be 1.
 
 If the cellular spaces are continuous:
 The difference is calculated by subtracting the value of a cell in the first cellular space,
