@@ -119,6 +119,6 @@ of the parameters of the Model with a subset of the available values.
 
 Strategies:
 - "factorial"  Simulate the Model with all combinations of the argument parameters. 
-- "repeated"  Simulate the Model a given number of times with the defined parameters. & model.
+- "repeated"  Simulate the Model a given number of times with the defined parameters.
 - "sample"  Run the model with a random combination of the possible parameters & parameters.
-- "selected" & This should test the Model with a given set of parameters values. In this case, the argument parameters must be a named table, where each position is another table describing the parameters to be used in such simulation.
+- "selected"  This should test the Model with a given set of parameters values. In this case, the argument parameters must be a named table, where each position is another table describing the parameters to be used in such simulation.
