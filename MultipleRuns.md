@@ -21,8 +21,8 @@ It returns a MultipleRuns table with the results:
 This should run the model 2*66 times to test all the possibilities for the parameters quantity times.
 - Repeated Example:
 
-[]!(http://i.imgur.com/7Zm3qG1.png)
-[]!(http://i.imgur.com/UVu40Bj.png)
+![](http://i.imgur.com/7Zm3qG1.png)
+![](http://i.imgur.com/UVu40Bj.png)
 
  This should run the model 10 times with the same parameters.
 - Sample Example:
