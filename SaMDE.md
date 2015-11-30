@@ -16,27 +16,7 @@
 - maximize An optional paramaters that determines if the fit will be maximized (true) or minimized (false, default value). 
 #Example:#
 
->
-import("calibration")
-local MyModel = Model{
-	x = Choice{min = -100, max = 100},
-	y = Choice{min = 1, max = 10},
-	finalTime = 1,
-	init = function(self)
-		self.timer = Timer{
-			Event{action = function()
-				self.value = 2 * self.x ^2 - 3 * self.x + 4 + self.y
-			end}
-	}
-	end
-}
-c = SAMDE{
-    model = MyModel,
-    parameters = {x = Choice{min = -100, max = 100}, y = Choice {min = 1, max = 10}, finalTime = 1},
-    fit = function(model)
-    		return model.value
-    end
-}
+![](http://i.imgur.com/QeOwAdK.png)
 
 ***
 SaMDE paper: http://1drv.ms/1NDhNIN
