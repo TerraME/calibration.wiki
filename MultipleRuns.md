@@ -23,6 +23,7 @@ It returns a MultipleRuns table with the results:
 
 ### Examples:
 - Complete Example:
+
 	import("calibration")
 	local MyModel = Model{
 		x = Choice{-100, -1, 0, 1, 2, 100},
@@ -63,8 +64,10 @@ It returns a MultipleRuns table with the results:
 		},
 		quantity = 2
 	}
-	This should run the model 2*66 times to test all the possibilities for the parameters quantity times.
-	- Repeated Example:
+
+This should run the model 2*66 times to test all the possibilities for the parameters quantity times.
+- Repeated Example:
+
 	local RainModel = Model{
 		water = Choice{min = 0, max = 100},
 		rain = Choice{min = 0, max = 20},
@@ -94,9 +97,11 @@ It returns a MultipleRuns table with the results:
 		},
 		quantity = 5
 	}
-	 This should run the model 5 times selecting random values from the defined parameters
-	 (if they are choice, otherwise use the only available value).
-	- Selected Example:
+
+This should run the model 5 times selecting random values from the defined parameters
+(if they are choice, otherwise use the only available value).
+- Selected Example:
+
 	x = MultipleRuns{
 		model = RainModel,
 		strategy = "selected",
