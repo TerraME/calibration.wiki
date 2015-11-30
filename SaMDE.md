@@ -1,8 +1,6 @@
 #1.3 The SaMDE Type.#
  Type to calibrate a model using a genetic algorithm based on the SaMDE function described on the Fraga, L. M et al. (2010) paper. It returns a SAMDE type with the fittest individual (a Model), its fit value, and the number of generations taken by the genetic algorithm to reach the result.
 
-SaMDE paper is available at: ( https://onedrive.live.com/redir?resid=50A40B914086BD50!4054&authkey=!ACNH3WpLEBuIOME&ithint=file%2cpdf ).
-
 #Output:#
 - fit The best fitness result returned by the SAMDE Algorithm.
 - instance The instance of the model with the best fitness.
@@ -39,3 +37,6 @@ c = SAMDE{
     		return model.value
     end
 }
+
+***
+SaMDE paper: https://onedrive.live.com/redirresid=50A40B914086BD50!4054&authkey=!ACNH3WpLEBuIOME&ithint=file%2cpdf 
