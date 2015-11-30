@@ -6,6 +6,34 @@ In addition to simple metrics to compare two discrete or continuous cellular spa
 
 At the end of the process all the different percentages are considered for the final fitness value, giving higher priority to those originating from smaller pixels comparison. The goal of the process is to consider the proportions between the data during the evaluation of a model. For example, in a deforestation model, besides the positions of the deforested regions, the deforested area ratios by district would be considered in assessing the accuracy of a model.
 
+#pixelByPixel metric:#
+
+ Compares two CelluarSpace pixel by pixel and returns
+a number with the average precision between the values in each cell of both CelluarSpace.
+This precision is either 1 or 0, it's 1 if both values are equal and 0 if they aren't.
+If both maps are equal, the final result will be 1.
+If it's continuous:
+The difference is calculated by subtracting the value of a cell in the first cellular space,
+with the value of the same cell in the second cellular space. 
+And the precision of each cell is (1 - difference).
+The final result is the sum of the precisions divided by the number of cells
+If it's discrete:
+This precision is either 1 or 0, it's 1 if both values are equal and 0 if they aren't equal.
+The final result is the sum of the precisions divided by the number of cells in the CelluarSpace.
+in the CelluarSpace.
+- cs1 First Cellular Space.
+- cs2 Second Cellular Space.
+- attribute1 attribute from the first cellular space that should be compared.
+- attribute2 attribute from the second cellular space that should be compared.
+- continuous boolean that indicates if the model is continuous
+(default: false, discrete model).
+
+>
+import("calibration")
+local cell = Cell{a = 0.8, b = 0.7}
+local cs = CellularSpace{xdim = 10, instance = cell}
+pixelByPixel(cs, cs, "a", "b")
+
 #MultiLevel Costanza Metric#
 - Compares two CelluarSpace according to the calibration method described in Costanza's
 paper and returns a number with the average precision between the values of both CelluarSpace.
