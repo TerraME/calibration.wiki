@@ -14,6 +14,7 @@
 - maxGen The maximum number of generations. If the simulation reaches this value, it stops and returns the Model that has the fittest result? TODO.
 - threshold If the fitness of a model reaches this value, SAMDE stops and returns such model.
 - maximize An optional paramaters that determines if the fit will be maximized (true) or minimized (false, default value). 
+
 #Example:#
 
 ![](http://i.imgur.com/QeOwAdK.png)
