@@ -1,8 +1,6 @@
 #Goodness of Fit metrics.#
 
-The Calibration package contains some goodness of fit metrics, that can be used to verify the accuracy of a model simulation when compared to real data or other reference data. In addition to simple metrics to compare two, discrete or continuous, cellular spaces cell by cell, the method proposed in Costanza's paper (Costanza, R, 1989) was also implemented.
-
-`The Calibration package contains some goodness of fit metrics, which are used to verify the accuracy of a model simulation, by comparing it to real data or other reference data.`
+`The Calibration package contains some goodness of fit metrics, which are used to verify the accuracy of a model simulation, by comparing it to real data or other reference data. In addition to simple metrics to compare two, discrete or continuous, cellular spaces cell by cell, the method proposed in Costanza's paper (Costanza, R, 1989) was also implemented.
 
  In this method, two cell spaces are initially compared cell by cell inside a 1x1 square representing a pixel, and the percentage difference is calculated, but every next step the squares dimensions are doubled.  For example, in the next step, each 2x2 dimension square would be considered as a single pixel in the cellular spaces, and the percentage differences between those pixels will be compared again.
 
