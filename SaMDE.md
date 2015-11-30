@@ -39,4 +39,4 @@ c = SAMDE{
 }
 
 ***
-SaMDE paper: https://onedrive.live.com/redirresid=50A40B914086BD50!4054&authkey=!ACNH3WpLEBuIOME&ithint=file%2cpdf 
+SaMDE paper:http://1drv.ms/1NDhNIN
