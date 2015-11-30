@@ -35,11 +35,12 @@ Parameters:
 - continuous boolean that indicates if the model is continuous
 (default: false, discrete model).
 
->
+`
 import("calibration")
 local cell = Cell{a = 0.8, b = 0.7}
 local cs = CellularSpace{xdim = 10, instance = cell}
 pixelByPixel(cs, cs, "a", "b")
+`
 
 #MultiLevel Costanza Metric#
 - Compares two CelluarSpace according to the calibration method described in Costanza's
