@@ -39,4 +39,4 @@ c = SAMDE{
 }
 
 ***
-SaMDE paper:http://1drv.ms/1NDhNIN
+SaMDE paper: http://1drv.ms/1NDhNIN
