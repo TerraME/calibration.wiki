@@ -35,12 +35,7 @@ Parameters:
 - continuous boolean that indicates if the model is continuous
 (default: false, discrete model).
 
-`
-import("calibration")
-local cell = Cell{a = 0.8, b = 0.7}
-local cs = CellularSpace{xdim = 10, instance = cell}
-pixelByPixel(cs, cs, "a", "b")
-`
+![](http://i.imgur.com/8QAcvoN.png)
 
 #MultiLevel Costanza Metric#
 - Compares two CelluarSpace according to the calibration method described in Costanza's
@@ -55,18 +50,7 @@ Parameters:
 - graphics Boolean argument that indicates whether or not to draw a Chart with each square fitness.
 (Default = False, discrete model).
 
->
-import("calibration")
-local cs = CellularSpace{
-			database = file("Costanza.map", "calibration"),
-			attrname = "Costanza"
-		}
-local cs2 = CellularSpace{
-				database = file("Costanza2.map", "calibration"),
-				attrname = "Costanza"
-		}
-multiLevel{cs1 = cs, cs2 = cs2, attribute = "Costanza", continuous = false, graphics = true
-
+![](http://i.imgur.com/U8a707z.png)
 ***
 
 Costanza paper: http://1drv.ms/1LI8Fvb
