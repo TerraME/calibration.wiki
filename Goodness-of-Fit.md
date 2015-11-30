@@ -1,4 +1,4 @@
-#1.4 Goodness of Fit metrics.#
+#Goodness of Fit metrics.#
 
 The Calibration package contains some goodness of fit metrics, that can be used to verify the accuracy of a model simulation when compared to real data or other reference data.
 
