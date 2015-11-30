@@ -1,4 +1,4 @@
-#1.2 Tipo Multiple Runs.
+#Tipo Multiple Runs.
 
 The Multiple Runs type has various model execution strategies, that can be used by the modeler
 to compare the results of a model and analyze it's behaviour in different scenarios.
