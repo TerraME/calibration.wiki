@@ -22,11 +22,16 @@ At the end of the process all the different percentages are considered for the f
 
 Compares two CellularSpace pixel by pixel and returns a number with the average precision between the values in each cell of both CellularSpace. This precision is either 1 or 0, it's 1 if both values are equal and 0 if they aren't. If both maps are equal, the final result will be 1.
 
-If the cellular spaces are continuous:
+`Compares two CellularSpace objects pixel by pixel, and returns a number with the average precision value. This precision is a value between 0 and 1. Two identical pixel maps, when compared, should return a value of 1.`
+
+### If the cellular spaces are continuous:
 The difference is calculated by subtracting the value of a cell in the first cellular space,
 with the value of the same cell in the second cellular space. 
 And the precision of each cell is (1 - difference).
 The final result is the sum of the precisions divided by the number of cells
+
+`The difference between `
+
 
 If the cellular spaces are discrete:
 This precision is either 1 or 0, it's 1 if both values are equal and 0 if they aren't equal.
