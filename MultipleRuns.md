@@ -11,101 +11,29 @@ It returns a MultipleRuns table with the results:
 ### Examples:
 - Complete Example:
 
->
-import("calibration")
-local MyModel = Model{
-	x = Choice{-100, -1, 0, 1, 2, 100},
-	y = Choice{min = 1, max = 10, step = 1},
-	finalTime = 1,
-	init = function(self)
-		self.timer = Timer{
-			Event{action = function()
-				self.value = 2 * self.x ^2 - 3 * self.x + 4 + self.y
-			end}
-	}
-	end
-}
-c = MultipleRuns{
-	model = MyModel,
-	strategy = "sample",
-	quantity = 5,
-	parameters = {
-		x = Choice{-100, -1, 0, 1, 2, 100},
-		y = Choice{min = 1, max = 10, step = 1},
-		finalTime = 1
- 	},
-	output = function(model)
-		return model.value
-	end,
-	additionalFunction = function(model)
-		return model.value/2
-	end
-}
+![](http://i.imgur.com/DNpKJqn.png)
+![](http://i.imgur.com/Et1S7Nd.png)
 
 - Factorial Example:
 
->
-MultipleRuns{
-	model = MyModel,
-	strategy = "factorial",
-	parameters = {
-		water = Choice{min = 10, max = 20, step = 1},
- 		rain = Choice{min = 10, max = 20, step = 2},
-		finalTime = 1
-	},
-	quantity = 2
-}
+![](http://i.imgur.com/mvB8d5P.png)
 
 This should run the model 2*66 times to test all the possibilities for the parameters quantity times.
 - Repeated Example:
 
->
-local RainModel = Model{
-	water = Choice{min = 0, max = 100},
-	rain = Choice{min = 0, max = 20},
-	init = function(self)
-		self.timer = Timer{
-			Event{action = function()
-				self.water = self.water + (self.rain - 150)
-			end}
-	}
-	end
-}
-r = MultipleRuns{
-	model = RainModel,
-	strategy = "repeated",
-	parameters = {water = 10, rain = 20, finalTime = 1},
-	quantity = 10,
-}
+![](http://i.imgur.com/jCHyHSg.png)
+![](http://i.imgur.com/GnHfpQz.png)
 
  This should run the model 10 times with the same parameters.
 - Sample Example:
 
->
-MultipleRuns{
-	model = MyModel,
-	strategy = "sample",
-	parameters = {
-		water = Choice{min = 10, max = 20, step = 1},
- 		rain = Choice{min = 10, max = 20, step = 2},
-		finalTime = 10,
-	},
-	quantity = 5
-}
+![](http://i.imgur.com/26Rxwwa.png)
 
  This should run the model 5 times selecting random values from the defined parameters
  (if they are choice, otherwise use the only available value).
 - Selected Example:
 
->
-x = MultipleRuns{
-	model = RainModel,
-	strategy = "selected",
-	parameters = {
-		scenario1 = {water = 10, rain = 20, finalTime = 10},
- 		scenario2 = {water = 5, rain = 10, finalTime = 10}
-	}
-}
+![](http://i.imgur.com/mGpZdde.png)
 
 #### Parameters
 - quantity: Quantity of runs that must be executed with the same parameters. The default value is 1.
