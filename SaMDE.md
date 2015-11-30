@@ -1,4 +1,4 @@
-#1.3 The SaMDE Type.#
+#The SaMDE Type.#
  Type to calibrate a model using a genetic algorithm based on the SaMDE function described on the Fraga, L. M et al. (2010) paper. It returns a SAMDE type with the fittest individual (a Model), its fit value, and the number of generations taken by the genetic algorithm to reach the result.
 
 #Output:#
