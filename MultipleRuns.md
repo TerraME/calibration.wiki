@@ -1,4 +1,4 @@
-
+#1.2 Tipo Multiple Runs.
 o factorial: Testa todas as possíveis combinações de um parâmetro executando uma simulação para cada uma delas.
 
 o repeat: Roda o modelo com os mesmos parâmetros repetidamente pela quantidade de vezes definida no parâmetro quantity.
@@ -18,19 +18,13 @@ O tipo Multiple Runs retorna uma tabela contendo os nomes de cada simulação e 
 The Multiple Runs type has various model execution strategies, that can be used by the modeler
 to compare the results of a model and analyze it's behaviour in different scenarios.
 It returns a MultipleRuns table with the results.
-@output simulations A table with the Model instances
-after the simulation. It is indexed by numbers
-according to the execution order.
-@output parameters A table with parameters used to instantiate the model
-in this simulation.
-(If MultipleRuns
-is executed twice with the same parameters, this table
-will be the same, even if the simulations produce different
-outputs. - To guarantee that, the algorithm must always call
-forEachOrderedElement. Is it true?
-ANSWER: Yes it's true.)
-@usage
--- Complete Example:
+
+## Output:
+-simulations A table with the Model instances after the simulation. It is indexed by numbers according to the execution order.
+- parameters A table with parameters used to instantiate the model in this simulation.
+
+### Examples:
+- Complete Example:
 import("calibration")
 local MyModel = Model{
 	x = Choice{-100, -1, 0, 1, 2, 100},
@@ -60,7 +54,7 @@ c = MultipleRuns{
 		return model.value/2
 	end
 }
--- Factorial Example:
+- Factorial Example:
 MultipleRuns{
 	model = MyModel,
 	strategy = "factorial",
@@ -71,8 +65,8 @@ MultipleRuns{
 	},
 	quantity = 2
 }
--- This should run the model 2*66 times to test all the possibilities for the parameters quantity times.
--- Repeated Example:
+This should run the model 2*66 times to test all the possibilities for the parameters quantity times.
+- Repeated Example:
 local RainModel = Model{
 	water = Choice{min = 0, max = 100},
 	rain = Choice{min = 0, max = 20},
@@ -90,8 +84,8 @@ r = MultipleRuns{
 	parameters = {water = 10, rain = 20, finalTime = 1},
 	quantity = 10,
 }
--- This should run the model 10 times with the same parameters.
--- Sample Example:
+ This should run the model 10 times with the same parameters.
+- Sample Example:
 MultipleRuns{
 	model = MyModel,
 	strategy = "sample",
@@ -102,9 +96,9 @@ MultipleRuns{
 	},
 	quantity = 5
 }
--- This should run the model 5 times selecting random values from the defined parameters
--- (if they are choice, otherwise use the only available value).
--- Selected Example:
+ This should run the model 5 times selecting random values from the defined parameters
+ (if they are choice, otherwise use the only available value).
+- Selected Example:
 x = MultipleRuns{
 	model = RainModel,
 	strategy = "selected",
@@ -113,7 +107,9 @@ x = MultipleRuns{
  		scenario2 = {water = 5, rain = 10, finalTime = 10}
 	}
 }
--- This should run the model 2 times with the same parameters defined in the vector of parameters.
+This should run the model 2 times with the same parameters defined in the vector of parameters.
+
+#### Parameters
 @arg data.quantity Quantity of runs that must be executed with the same parameters.
 The default value is 1.
 @arg data.model The Model to be instantiated and executed several times.
