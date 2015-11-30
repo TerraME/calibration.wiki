@@ -30,13 +30,16 @@ with the value of the same cell in the second cellular space.
 And the precision of each cell is (1 - difference).
 The final result is the sum of the precisions divided by the number of cells
 
-`The difference between `
+`We compare two cells by calculating the absolute difference between them. The precision of a cell is 1 minus this difference. The final result for the map is the sum of the precision by all cells, divided by the number of cells.`
 
-
-If the cellular spaces are discrete:
+### If the cellular spaces are discrete:
 This precision is either 1 or 0, it's 1 if both values are equal and 0 if they aren't equal.
 The final result is the sum of the precisions divided by the number of cells in the CelluarSpace.
 in the CelluarSpace.
+
+`The precision between two cells is 1 if the value of both cells is equal, and 0 otherwise. The 
+total precision for the maps is the sum of the cell precisions, divided by the number of cells`
+
 
 Parameters:
 - cs1 First Cellular Space.
