@@ -9,8 +9,8 @@ This tool was developed as a package for the [TerraME](https://github.com/TerraM
 Multiple-Runs, SaMDE (Self-Adaptive Mutation in the Differential Evolution), and Goodness-Of-Fit.
 ***
 
- The Multiple-Runs type has a variety of strategies to simulate a [model](https://github.com/TerraME/terrame/wiki/Models), allowing the modeler to compare results of different tests to analyze the behavior of a model under different scenarios.
+ The [Multiple-Runs](https://github.com/pedro-andrade-inpe/calibration/wiki/MultipleRuns) type has a variety of strategies to simulate a [model](https://github.com/TerraME/terrame/wiki/Models), allowing the modeler to compare results of different tests to analyze the behavior of a model under different scenarios.
 
- The SAMDE type execute the automatic calibration of a [model](https://github.com/TerraME/terrame/wiki/Models) using genetic algorithms, returning the best parametrization according to criteria defined by the user.
+ The [SaMDE](https://github.com/pedro-andrade-inpe/calibration/wiki/SaMDE) type execute the automatic calibration of a [model](https://github.com/TerraME/terrame/wiki/Models) using genetic algorithms, returning the best parametrization according to criteria defined by the user.
 
- Lastly the Goodness-Of-Fit metrics evaluate the accuracy of a [model](https://github.com/TerraME/terrame/wiki/Models) when compared to a given reference. The code of the package is open-source and is available in the project page at GitHub.
+ Lastly the [Goodness-of-Fit](https://github.com/pedro-andrade-inpe/calibration/wiki/Goodness-of-Fit) metrics evaluate the accuracy of a [model](https://github.com/TerraME/terrame/wiki/Models) when compared to a given reference. The code of the package is open-source and is available in the project page at GitHub.
