@@ -1,5 +1,5 @@
 #Introduction#
-The Calibration package was developed, to facilitate the calibration process of environmental [models](https://github.com/TerraME/terrame/wiki/Models), offering a complete interface to calibrate, test, and evaluate models.
+The Calibration package was developed, to facilitate the calibration process of environmental [models](https://github.com/TerraME/terrame/wiki/Models), offering a complete interface to calibrate, test, and evaluate [models](https://github.com/TerraME/terrame/wiki/Models).
 
 This tool was developed as a package for the [TerraME](https://github.com/TerraME/terrame) modelling and simulation platform, developed by INPE. This package can be used to calibrate Amazon forest deforestation models, testing the model and to compare its results with real scenarios, adjusting its parameters.
 
