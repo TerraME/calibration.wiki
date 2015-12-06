@@ -6,7 +6,7 @@ This tool was developed as a package for the [TerraME](https://github.com/TerraM
 #Classes#
  A class definition was implemented for each of the [package](https://github.com/TerraME/terrame/wiki/Packages) functionalities:
 ***
-Multiple-Runs, SaMDE (Self-Adaptive Mutation in the Differential Evolution), and Goodness-Of-Fit.
+Goodness-Of-FitMultiple-Runs, SaMDE (Self-Adaptive Mutation in the Differential Evolution), and Multiple-Runs.
 ***
  The [Goodness-of-Fit](https://github.com/pedro-andrade-inpe/calibration/wiki/1.1---Goodness-of-Fit) metrics evaluate the accuracy of a [model](https://github.com/TerraME/terrame/wiki/Models) when compared to a given reference. The code of the package is open-source and is available in the project page at GitHub.
 
