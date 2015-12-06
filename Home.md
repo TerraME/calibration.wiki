@@ -1,7 +1,7 @@
 #Introduction#
-The Calibration package was developed, to facilitate the calibration process of environmental models, offering a complete interface to calibrate, test, and evaluate models.
+The Calibration package was developed, to facilitate the calibration process of environmental [models](https://github.com/TerraME/terrame/wiki/Models), offering a complete interface to calibrate, test, and evaluate models.
 
-This tool was developed as a package for the TerraME modelling and simulation platform, developed by INPE. This package can be used to calibrate Amazon forest deforestation models, testing the model and to compare its results with real scenarios, adjusting its parameters.
+This tool was developed as a package for the [TerraME](https://github.com/TerraME/terrame) modelling and simulation platform, developed by INPE. This package can be used to calibrate Amazon forest deforestation models, testing the model and to compare its results with real scenarios, adjusting its parameters.
 
 #Classes#
  A class definition was implemented for each of the package functionalities:
@@ -9,8 +9,8 @@ This tool was developed as a package for the TerraME modelling and simulation pl
 Multiple-Runs, SaMDE (Self-Adaptive Mutation in the Differential Evolution), and Goodness-Of-Fit.
 ***
 
- The Multiple-Runs type has a variety of strategies to simulate a model, allowing the modeler to compare results of different tests to analyze the behavior of a model under different scenarios.
+ The Multiple-Runs type has a variety of strategies to simulate a [model](https://github.com/TerraME/terrame/wiki/Models), allowing the modeler to compare results of different tests to analyze the behavior of a model under different scenarios.
 
- The SAMDE type execute the automatic calibration of a model using genetic algorithms, returning the best parametrization according to criteria defined by the user.
+ The SAMDE type execute the automatic calibration of a [model](https://github.com/TerraME/terrame/wiki/Models) using genetic algorithms, returning the best parametrization according to criteria defined by the user.
 
- Lastly the Goodness-Of-Fit metrics evaluate the accuracy of a model when compared to a given reference. The code of the package is open-source and is available in the project page at GitHub.
+ Lastly the Goodness-Of-Fit metrics evaluate the accuracy of a [model](https://github.com/TerraME/terrame/wiki/Models) when compared to a given reference. The code of the package is open-source and is available in the project page at GitHub.
