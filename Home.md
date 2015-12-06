@@ -16,4 +16,7 @@ Multiple-Runs, SaMDE (Self-Adaptive Mutation in the Differential Evolution), and
  Lastly the [Goodness-of-Fit](https://github.com/pedro-andrade-inpe/calibration/wiki/Goodness-of-Fit) metrics evaluate the accuracy of a [model](https://github.com/TerraME/terrame/wiki/Models) when compared to a given reference. The code of the package is open-source and is available in the project page at GitHub.
 
 #Usage#
-To use any of the functions and types in this [package](https://github.com/TerraME/terrame/wiki/Packages), you must download and install this package in your terrame plataform.
+ To use any of the functions and types in this [package](https://github.com/TerraME/terrame/wiki/Packages), you must first download and install this package in your terrame plataform.
+ This package is avaliable for download on the releases tab of the git hub project, after downloading the .zip file, open the terrame platform, select "install new package" and choose the "calibration.zip" file.
+ To be able to use an installed package in your programs, you must first import it using:
+> import("calibration")
