@@ -28,10 +28,9 @@ Goodness-Of-Fit, SaMDE (Self-Adaptive Mutation in the Differential Evolution), a
 `Cell`: "A spatial location with homogeneous internal content. It is a table that may contain nearness relations as well as persistent and runtime attributes. Persistent attributes can be loaded from databases using CellularSpace, while runtime attributes can be created along the simulation."
 ***
  Finally, after the model has been calibrated the MultipleRuns class can be used to execute the model using different strategies and scenarios to study the model results.
- The MultipleRuns function receives a Model type, a table of possible parameters for the model, strategy for the model execution and output function, defined by the user, that receives an executed model and may be used to save and compare their results. 
- When executed, it creates a new model for each of the parameters combination defined by the selected strategy. It executes each of these model using the TerraME modeling platform, the executed model is passed to the user defined output functions so it's result can be saved.
+ The MultipleRuns function receives a Model type, a table of possible parameters for the model, strategy for the model execution and output function, defined by the user, that receives an executed model and may be used to save and compare their results.
 
- The MultipleRuns type returns a table indexed by the parameters names, with it's initial value in each of the instantiated models. The MultipleRuns function get can be used to return a table with the initial parameters for a single instantiated model given it's index in the execution order.
+ The MultipleRuns type creates a folder for each of the different simulations, so the output function results can be saved inside that folder, and returns a table indexed by the parameters names, with it's initial value in each of the instantiated models. The MultipleRuns function get can be used to return a table with the initial parameters for a single instantiated model given it's index in the execution order.
 #Usage#
  To use any of the functions and types in this [package](https://github.com/TerraME/terrame/wiki/Packages), you must first download and install this package in your terrame plataform.This package is avaliable for download on the releases tab of the git hub project.
 
