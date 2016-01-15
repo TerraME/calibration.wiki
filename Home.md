@@ -1,40 +1,43 @@
 #Introduction#
-The Calibration [package](https://github.com/TerraME/terrame/wiki/Packages) was developed, to facilitate the calibration process of environmental models, offering a complete interface to calibrate, test, and evaluate [models](https://github.com/TerraME/terrame/wiki/Models).
+The Calibration [package](https://github.com/TerraME/terrame/wiki/Packages) was developed to facilitate the calibration process of environmental models. It offers a complete interface to calibrate, test, and evaluate [models](https://github.com/TerraME/terrame/wiki/Models) defined in TerraME.
 
-This tool was developed as a package for the [TerraME](https://github.com/TerraME/terrame/wiki) modelling and simulation platform, developed by INPE. This package can be used to calibrate Amazon forest deforestation models, testing the model and to compare its results with real scenarios, adjusting its parameters.
+This tool was developed as a package for [TerraME](https://github.com/TerraME/terrame/wiki), a modeling and simulation platform developed by INPE. This package can be used to calibrate models such as Amazon forest deforestation models, to test the model and to compare its results with real scenarios, adjusting its parameters.
+
+The code of this package is open-source and is available in the [project page at GitHub](https://github.com/pedro-andrade-inpe/calibration).
 
 #Classes#
- A class definition was implemented for each of the [package](https://github.com/TerraME/terrame/wiki/Packages) functionalities:
+ The functionalities of this [package](https://github.com/TerraME/terrame/wiki/Packages) are implemented in three separate classes:
 ***
 Goodness-Of-Fit, SaMDE (Self-Adaptive Mutation in the Differential Evolution), and Multiple-Runs.
 ***
- The [Goodness-of-Fit](https://github.com/pedro-andrade-inpe/calibration/wiki/1.1---Goodness-of-Fit) metrics evaluate the accuracy of a [model](https://github.com/TerraME/terrame/wiki/Models) when compared to a given reference. The code of the package is open-source and is available in the project page at GitHub.
+ The [Goodness-of-Fit](https://github.com/pedro-andrade-inpe/calibration/wiki/1.1---Goodness-of-Fit) class implements metrics that evaluate the accuracy of a [model](https://github.com/TerraME/terrame/wiki/Models) when compared to a given reference.
 
- The [SaMDE](https://github.com/pedro-andrade-inpe/calibration/wiki/1.2-SaMDE) type execute the automatic calibration of a [model](https://github.com/TerraME/terrame/wiki/Models) using genetic algorithms, returning the best parametrization according to criteria defined by the user.
+ The [SaMDE](https://github.com/pedro-andrade-inpe/calibration/wiki/1.2-SaMDE) class executes the automatic calibration of a [model](https://github.com/TerraME/terrame/wiki/Models) using genetic algorithms. It returns the best set of parameters according to a criteria defined by the user.
 
- The [Multiple-Runs](https://github.com/pedro-andrade-inpe/calibration/wiki/1.3-MultipleRuns) type has a variety of strategies to simulate a [model](https://github.com/TerraME/terrame/wiki/Models), allowing the modeler to compare results of different tests to analyze the behavior of a model under different scenarios.
+ The [Multiple-Runs](https://github.com/pedro-andrade-inpe/calibration/wiki/1.3-MultipleRuns) class implements a variety of strategies to simulate a [model](https://github.com/TerraME/terrame/wiki/Models). It allows the modeller to compare results of different parameter sets, and to analyse the behaviour of a model under different scenarios.
 
-#The Calibration Package#
- To illustrate the use of our package, we will use a model that simulates a fire in a forest as an example. The calibration package has classes to help with each of steps of calibrating a Model TerraME type. 
+#Usage#
+ To illustrate the use of our package, we will use the fireInTheForest `Model` (a model that simulates the spread of fire in a forest). The calibration package has classes to help with each of steps of calibrating a `Model TerraME` type. 
 
- First the fireInTheForest `Model` can be calibrated with the genetic algorithm in SaMDE. SaMDE receives some information such as the fireInTheForest `Model`, the possible range of parameters for the model arguments and a fitness function defined by the user. The fit function is used by the genetic algorithm to evaluate the model and find the result with the best fitness.
+ First the model can be calibrated using the genetic algorithm in SaMDE. SaMDE receives some information such as the fireInTheForest `Model` object, the possible range for each of the model parameters, and a fitness function defined by the user. The fitness function is used by the genetic algorithm to evaluate the model and find the set of parameters that has the best fitness.
 
- To help in the creating of a fitness function there's the goodness-of-fit class, which implements various methods for evaluating a model result in comparison to the real world (or other reference data). These goodness-of-fit methods receive a `cellularSpace` as an argument, a TerraME useful for storing model results.
+ To help in the creation of a fitness function there is the goodness-of-fit class. This class implements various methods to evaluate a model result. The result is compared with some other reference data provided by the user. The methods implemented by goodness-of-fit receive a `cellularSpace` as an argument, a TerraME structure useful for storing model results.
 ***
- A `cellularSpace` is a table of cell or agents, capable of storing arguments and interact with each other, displayed in a 2 dimensional grid.
+ A `cellularSpace` is a table containing a 2 dimensional grid of `Cells`. These cells are capable of storing arguments and interacting with each other. From the TerraME documentation:
 
 `cellularSpace`: "A multivalued set of Cells. It can be retrieved from databases, files, or created directly within TerraME. Every Cell of a CellularSpace has an (x, y) location. The Cell with lower (x, y) represents the upper left location."
 
 `Cell`: "A spatial location with homogeneous internal content. It is a table that may contain nearness relations as well as persistent and runtime attributes. Persistent attributes can be loaded from databases using CellularSpace, while runtime attributes can be created along the simulation."
 ***
- Finally, after the model has been calibrated the MultipleRuns class can be used to execute the model using different strategies and scenarios to study the model results.
- The MultipleRuns function receives a Model type, a table of possible parameters for the model, strategy for the model execution and output functions
+ Finally, after the model has been calibrated, the MultipleRuns class can be used to execute the model using different strategies and scenarios to study its results.
+ The MultipleRuns function receives a `Model` type, a table of possible parameters for the model, a strategy for the model's execution and one or more output functions.
 ***
-Output: Functions defined by the user, that receives an executed model and may be used to save and compare their results.
+Output: One or more functions defined by the user. Each function must receive an executed model and may be used to save and/or compare their results.
 ***
- The MultipleRuns type creates a folder for each of the different simulations, so the output function results can be saved inside that folder, and returns a table indexed by the parameters names, with it's initial value in each of the instantiated models. The MultipleRuns function get can be used to return a table with the initial parameters for a single instantiated model given it's index in the execution order.
-#Usage#
- To use any of the functions and types in this [package](https://github.com/TerraME/terrame/wiki/Packages), you must first download and install this package in your terrame plataform.This package is avaliable for download on the releases tab of the git hub project.
+ The MultipleRuns type creates a folder for each of the different simulations, so the results from output functions can be saved inside that folder. It returns a table indexed by execution order, containing the initial value for each of the instantiated models.
 
- After downloading the .zip file, open the terrame platform, select "install new package" and choose the "calibration.zip" file. To be able to use an installed package in your programs, you must first import it using:
+#Installation#
+ To use any of the functions and types in this [package](https://github.com/TerraME/terrame/wiki/Packages), you must first download and install this package into your TerraME platform. This package is available for download on the releases tab of the git hub project.
+
+ After downloading the .zip file, open the TerraME platform, select "install new package" and choose the "calibration.zip" file. To be able to use an installed package in your programs, you must first import it using:
 > import("calibration")
