@@ -32,9 +32,9 @@ Goodness-Of-Fit, SaMDE (Self-Adaptive Mutation in the Differential Evolution), a
  Finally, after the model has been calibrated, the MultipleRuns class can be used to execute the model using different strategies and scenarios to study its results.
  The MultipleRuns function receives a `Model` type, a table of possible parameters for the model, a strategy for the model's execution and one or more output functions.
 ***
-Output: One or more functions defined by the user. Each function must receive an executed model and may be used to save and/or compare their results.
+Output: One or more functions defined by the user. Each function must receive an executed model and may be used to save and/or compare their results. The return value of these functions are in the multipleRuns output table.
 ***
- The MultipleRuns type creates a folder for each of the different simulations, so the results from output functions can be saved inside that folder. It returns a table indexed by execution order, containing the initial value for each of the instantiated models.
+ The MultipleRuns type creates a folder for each of the different simulations, so the results from output functions can be saved inside that folder. It returns a table indexed by execution order containing the initial value for each of the instantiated models, the return values of the output functions, and the folderName for each simulation.
 
 #Installation#
  To use any of the functions and types in this [package](https://github.com/TerraME/terrame/wiki/Packages), you must first download and install this package into your TerraME platform. This package is available for download on the releases tab of the git hub project.
